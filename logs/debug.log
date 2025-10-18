@@ -9921,3 +9921,4 @@ Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING
 [18Oct2025 12:56:30.866] [Server thread/INFO] [AllTheLeaks/]: |- LevelChunk (minecraft): 4967
 [18Oct2025 12:56:30.866] [Server thread/INFO] [AllTheLeaks/]: | Player:
 [18Oct2025 12:56:30.866] [Server thread/INFO] [AllTheLeaks/]: |- ServerPlayer (minecraft): 1
+[18Oct2025 13:01:30.803] [Server thread/DEBUG] [net.neoforged.neoforge.common.CommonHooks/WP]: Gathered mod list to write to world save world
